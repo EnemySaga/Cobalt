@@ -6,8 +6,9 @@ A **runtime** developer tool for the **Roblox Game Engine** to monitor and
 
 intercept incoming and outgoing network traffic with beautiful opinionated UI.
 
+**Cobalt Reupload**
 ```lua
-loadstring(game:HttpGet("https://github.com/EnemySaga/cobalt/releases/download/release/Cobalt.luau"))()
+loadstring(game:HttpGet("https://github.com/EnemySaga/Cobalt/releases/download/2.2.5.3/Cobalt.luau"))()
 ```
 
 </div>
